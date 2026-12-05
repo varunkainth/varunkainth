@@ -1,40 +1,59 @@
-# Hi, I’m Varun 👋
+<p align="center">
+  <a href="https://github.com/varunkainth"><img src="https://varunkainth.github.io/software-portfolio/portfolio-icon.png" width="64" height="64" alt=""></a>
+</p>
 
-I’m an Electronics and Communication Engineering graduate. I build software as a hobby and explore digital design, embedded systems, and RISC-V processor design.
+<h1 align="center">👋 Hi, I’m Varun</h1>
 
-## Portfolios
+<p align="center"><strong>Software development · Digital design · Embedded systems</strong></p>
 
-| Portfolio | What you’ll find |
+<p align="center">I studied Electronics and Communication Engineering, build apps as a hobby, and am designing a 32-bit single-core RISC-V CPU.</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h2>Software</h2>
+      <p>I take web and mobile projects from interface design to implementation.</p>
+      <a href="https://varunkainth.github.io/software-portfolio/"><strong>Explore Software →</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <h2>Electronics</h2>
+      <p>I work on digital logic, hardware prototypes, and equipment troubleshooting.</p>
+      <a href="https://varunkainth.github.io/electronics-portfolio/"><strong>Explore Electronics →</strong></a>
+    </td>
+  </tr>
+</table>
+
+## Selected work
+
+| Project | What I built | Explore |
+| --- | --- | --- |
+| **VyaparX** | A platform for Indian small businesses to track inventory, create GST invoices, and record payments. I designed and implemented it end to end. | [Live site](https://vyaparx.online/) · [Source](https://github.com/varunkainth/VyaparX) |
+| **Expense Tracker** | A local-first mobile app for personal and work expenses, budgets, recurring payments, and splitting shared costs. | [Web app](https://expense-tracker-web-0yvw.onrender.com/) · [Source](https://github.com/varunkainth/Expense-Tracker) |
+| **32-bit RISC-V CPU** · In progress | A single-core processor design. The interactive RV32I demo follows an `addi` instruction through a labeled datapath from fetch to write-back. | [CPU walkthrough](https://varunkainth.github.io/electronics-portfolio/#cpu-demo) |
+| **Accident Detection and Alert System** | A hardware project that detects a possible accident and sends an alert. The animated demo follows the event from impact to notification. | [Alert demo](https://varunkainth.github.io/electronics-portfolio/#accident-demo) |
+
+## Experience and education
+
+| Where | What I did |
 | --- | --- |
-| [Software portfolio](https://varunkainth.github.io/software-portfolio/) | Full-stack and mobile projects, including VyaparX and Expense Tracker |
-| [Electronics portfolio](https://varunkainth.github.io/electronics-portfolio/) | An interactive CPU datapath, an accident detection demo, and my experience with antenna design and equipment troubleshooting |
+| **Unicorn Denmart** · Aug 2026–Present | Learning to install and troubleshoot intraoral scanners and cameras, RVG and OPG imaging systems, and CAD/CAM equipment. |
+| **FusionHawk Pvt. Ltd.** · Sep 2025–Aug 2026 | Worked as a Software Developer on Zoho products and provided services to customers. |
+| **DRDO SSPL** · Internship | Designed a 5 GHz antenna in Ansys and evaluated its performance. |
+| **G.B. Pant DSEU Okhla** | B.Tech. in Electronics and Communication Engineering. |
 
-## Featured projects
+## What I work with
 
-- **[VyaparX](https://github.com/varunkainth/VyaparX)** — I designed and built a full-stack platform for small businesses to manage inventory, GST invoices, and payments. [Live site](https://vyaparx.online/)
-- **[Expense Tracker](https://github.com/varunkainth/Expense-Tracker)** — A local-first mobile app for spending, budgets, and shared expenses. [Web app](https://expense-tracker-web-0yvw.onrender.com/)
-- **32-bit single-core RISC-V CPU** — In progress. The [interactive RV32I walkthrough](https://varunkainth.github.io/electronics-portfolio/#cpu-demo) follows an instruction from fetch through write-back.
-- **Accident Detection and Alert System** — A hardware project that detects a possible accident and sends an alert. [Animated demo](https://varunkainth.github.io/electronics-portfolio/#accident-demo)
-
-## Experience
-
-- **Unicorn Denmart** · Learning to install and troubleshoot dental imaging and CAD/CAM equipment.
-- **FusionHawk Pvt. Ltd.** · Worked as a Software Developer on Zoho products and provided services to customers.
-- **DRDO SSPL** · Designed and evaluated a 5 GHz antenna in Ansys during my internship.
-
-## Tools & interests
-
-- **Software:** React, React Native, TypeScript, Node.js, Express, PostgreSQL, SQLite, MongoDB, Redis, and Tailwind CSS.
-- **Electronics:** Verilog, digital design, design for testability (DFT), embedded systems, RISC-V, and Ansys.
+- **Software** — React, React Native, TypeScript, Node.js, Express, PostgreSQL, SQLite, MongoDB, Redis, and Tailwind CSS.
+- **Electronics** — Verilog, digital design, design for testability (DFT), embedded systems, RISC-V, and Ansys.
 
 <details>
-<summary>Earlier software work</summary>
+<summary>Earlier software projects</summary>
 
-- **Task Management System:** A system with task management, attendance tracking, and multi-level user roles.
-- **Notification System:** Real-time notifications for new intern registrations and acceptance or rejection.
-- **Notes Feature:** A React and Tailwind CSS project for creating, editing, and organizing notes.
-- **File Handling with Cloudinary:** File uploads and management.
-- **Firebase Authentication:** GitHub sign-in.
+- **Task Management System** — Task management, attendance tracking, and multi-level user roles.
+- **Notification System** — Real-time notifications for intern registrations and acceptance or rejection.
+- **Notes Feature** — A React and Tailwind CSS project for creating, editing, and organizing notes.
+- **File Handling with Cloudinary** — File uploads and management.
+- **Firebase Authentication** — GitHub sign-in.
 
 </details>
 
