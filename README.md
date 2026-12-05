@@ -1,45 +1,43 @@
-# Hi, I'm Varun! 👋
+# Hi, I’m Varun 👋
 
-Welcome to my GitHub profile! I'm a passionate backend developer 🚀 with a strong focus on building scalable and efficient systems. My expertise lies in working with technologies like Node.js, Express, Mongoose, and databases. I'm also exploring the world of AI and ML 🤖, with a keen interest in using Django for backend development.
+I’m an Electronics and Communication Engineering graduate. I build software as a hobby and explore digital design, embedded systems, and RISC-V processor design.
 
-> "Code is like humor. When you have to explain it, it’s bad." – Cory House
+## Portfolios
 
-## 🚀 My Projects
+| Portfolio | What you’ll find |
+| --- | --- |
+| [Software portfolio](https://varunkainth.github.io/software-portfolio/) | Full-stack and mobile projects, including VyaparX and Expense Tracker |
+| [Electronics portfolio](https://varunkainth.github.io/electronics-portfolio/) | An interactive CPU datapath, an accident detection demo, and my experience with antenna design and equipment troubleshooting |
 
-### 🛠️ Backend Systems
-- **Task Management System**: A comprehensive system that includes task management features, attendance tracking, and multi-level user roles.
-- **Notification System**: A real-time notification system that alerts admins of new intern registrations and tracks acceptance or rejection.
+## Featured projects
 
-### 🎨 Frontend Development
-- **Notes Feature**: A React project for creating, editing, and organizing notes with Tailwind CSS. Includes features like deleting notes, choosing background colors, and displaying them in a grid layout.
+- **[VyaparX](https://github.com/varunkainth/VyaparX)** — I designed and built a full-stack platform for small businesses to manage inventory, GST invoices, and payments. [Live site](https://vyaparx.online/)
+- **[Expense Tracker](https://github.com/varunkainth/Expense-Tracker)** — A local-first mobile app for spending, budgets, and shared expenses. [Web app](https://expense-tracker-web-0yvw.onrender.com/)
+- **32-bit single-core RISC-V CPU** — In progress. The [interactive RV32I walkthrough](https://varunkainth.github.io/electronics-portfolio/#cpu-demo) follows an instruction from fetch through write-back.
+- **Accident Detection and Alert System** — A hardware project that detects a possible accident and sends an alert. [Animated demo](https://varunkainth.github.io/electronics-portfolio/#accident-demo)
 
-### ☁️ Cloud Services
-- **File Handling with Cloudinary**: Integrated Cloudinary for seamless file uploads and management.
+## Experience
 
-### 🛠️ Tools & Technologies
-- **Node.js & Express**: Building robust backend systems.
-- **MongoDB & Mongoose**: Efficient database management.
-- **Redis**: Caching and session management.
-- **Tailwind CSS**: Styling React components.
-- **React & TypeScript**: Frontend development with Vite.
-- **Firebase Authentication**: Implementing secure authentication with GitHub.
+- **Unicorn Denmart** · Learning to install and troubleshoot dental imaging and CAD/CAM equipment.
+- **FusionHawk Pvt. Ltd.** · Worked as a Software Developer on Zoho products and provided services to customers.
+- **DRDO SSPL** · Designed and evaluated a 5 GHz antenna in Ansys during my internship.
 
-## 💼 What I'm Working On
-- **Google & GitHub OAuth**: Implementing OAuth for user sign-up.
-- **Two-Factor Authentication**: Adding TOTP-based two-step authentication using Google Authenticator.
-- **Task Management System**: Enhancing task tracking features with real-time updates.
+## Tools & interests
 
-## 📫 How to Reach Me
-- **GitHub**: [Varun Kainth](https://github.com/varunkainth)
-- **LinkedIn**: [Varun Kainth](https://www.linkedin.com/in/varun-kainth-6812b0200/)
-- **Email**: [varunkainth](mailto:varunkainth11@outlook.com)
+- **Software:** React, React Native, TypeScript, Node.js, Express, PostgreSQL, SQLite, MongoDB, Redis, and Tailwind CSS.
+- **Electronics:** Verilog, digital design, design for testability (DFT), embedded systems, RISC-V, and Ansys.
 
-## ⚡ Fun Facts
-- I prefer Tailwind CSS over styled-components for its simplicity and flexibility.
-- I'm constantly exploring new technologies to stay updated in the ever-evolving tech landscape.
+<details>
+<summary>Earlier software work</summary>
 
----
+- **Task Management System:** A system with task management, attendance tracking, and multi-level user roles.
+- **Notification System:** Real-time notifications for new intern registrations and acceptance or rejection.
+- **Notes Feature:** A React and Tailwind CSS project for creating, editing, and organizing notes.
+- **File Handling with Cloudinary:** File uploads and management.
+- **Firebase Authentication:** GitHub sign-in.
 
-Feel free to explore my repositories and connect with me for collaboration or discussions!
+</details>
 
-> "Any fool can write code that a computer can understand. Good programmers write code that humans can understand." – Martin Fowler
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/varun-k-6812b0200/) · [Email Varun](mailto:varunkainth9@gmail.com)
